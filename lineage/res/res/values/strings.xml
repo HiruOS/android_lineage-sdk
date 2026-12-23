@@ -85,11 +85,11 @@
     <!-- About device screen, build date -->
     <string name="build_date">Build date</string>
     <!-- About device screen, Evolution X API Level -->
-    <string name="lineage_api_level">Evolution X API level</string>
+    <string name="lineage_api_level">HiruOS API level</string>
     <!-- About device screen, Evolution X updates -->
-    <string name="lineage_updates">Evolution X updates</string>
+    <string name="lineage_updates">HiruOS updates</string>
     <!-- About device screen, Evolution X version -->
-    <string name="lineage_version">Evolution X version</string>
+    <string name="lineage_version">Versão do HiruOS</string>
     <!-- About device screen, vendor security patch -->
     <string name="lineage_vendor_security_patch">Vendor security patch level</string>
 
